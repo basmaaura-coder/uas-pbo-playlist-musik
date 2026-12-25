@@ -82,6 +82,6 @@ Urutan pengujian:
 6. Hapus lagu menggunakan `DELETE /lagu/1`.
 
 ## Identitas
-NIM: [isi NIM]
-Nama: [isi nama]
-Link GitHub: [isi setelah repository dibuat]
+NIM: [STI202504256]
+Nama: [Basma Aura Ekriest Rahayu]
+Link GitHub: [https://github.com/basmaaura-coder/uas-pbo-playlist-musik]
